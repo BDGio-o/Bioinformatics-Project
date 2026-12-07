@@ -1,0 +1,81 @@
+variant_id	reference_header	error_type	error_rate	requested_events	variant_length	random_seed
+ref1_substitution_1pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	substitution	0.01	16	1550	20261203
+ref1_substitution_5pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	substitution	0.05	78	1550	20261203
+ref1_substitution_10pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	substitution	0.10	155	1550	20261203
+ref1_substitution_20pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	substitution	0.20	310	1550	20261203
+ref1_insertion_1pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	insertion	0.01	16	1566	20261203
+ref1_insertion_5pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	insertion	0.05	78	1628	20261203
+ref1_insertion_10pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	insertion	0.10	155	1705	20261203
+ref1_insertion_20pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	insertion	0.20	310	1860	20261203
+ref1_deletion_1pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	deletion	0.01	16	1534	20261203
+ref1_deletion_5pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	deletion	0.05	78	1472	20261203
+ref1_deletion_10pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	deletion	0.10	155	1395	20261203
+ref1_deletion_20pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	deletion	0.20	310	1240	20261203
+ref1_sequencing_error_1pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	sequencing_error	0.01	16	1551	20261203
+ref1_sequencing_error_5pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	sequencing_error	0.05	78	1559	20261203
+ref1_sequencing_error_10pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	sequencing_error	0.10	155	1557	20261203
+ref1_sequencing_error_20pct	NR_102783.2 Bacillus subtilis subsp. subtilis strain 168 16S ribosomal RNA, complete sequence	sequencing_error	0.20	310	1554	20261203
+ref2_substitution_1pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	substitution	0.01	15	1529	20261203
+ref2_substitution_5pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	substitution	0.05	76	1529	20261203
+ref2_substitution_10pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	substitution	0.10	153	1529	20261203
+ref2_substitution_20pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	substitution	0.20	306	1529	20261203
+ref2_insertion_1pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	insertion	0.01	15	1544	20261203
+ref2_insertion_5pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	insertion	0.05	76	1605	20261203
+ref2_insertion_10pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	insertion	0.10	153	1682	20261203
+ref2_insertion_20pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	insertion	0.20	306	1835	20261203
+ref2_deletion_1pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	deletion	0.01	15	1514	20261203
+ref2_deletion_5pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	deletion	0.05	76	1453	20261203
+ref2_deletion_10pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	deletion	0.10	153	1376	20261203
+ref2_deletion_20pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	deletion	0.20	306	1223	20261203
+ref2_sequencing_error_1pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	sequencing_error	0.01	15	1527	20261203
+ref2_sequencing_error_5pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	sequencing_error	0.05	76	1527	20261203
+ref2_sequencing_error_10pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	sequencing_error	0.10	153	1549	20261203
+ref2_sequencing_error_20pct	NR_074784.2 Bacteroides fragilis NCTC 9343 16S ribosomal RNA, complete sequence	sequencing_error	0.20	306	1534	20261203
+ref3_substitution_1pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	substitution	0.01	15	1532	20261203
+ref3_substitution_5pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	substitution	0.05	77	1532	20261203
+ref3_substitution_10pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	substitution	0.10	153	1532	20261203
+ref3_substitution_20pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	substitution	0.20	306	1532	20261203
+ref3_insertion_1pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	insertion	0.01	15	1547	20261203
+ref3_insertion_5pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	insertion	0.05	77	1609	20261203
+ref3_insertion_10pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	insertion	0.10	153	1685	20261203
+ref3_insertion_20pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	insertion	0.20	306	1838	20261203
+ref3_deletion_1pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	deletion	0.01	15	1517	20261203
+ref3_deletion_5pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	deletion	0.05	77	1455	20261203
+ref3_deletion_10pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	deletion	0.10	153	1379	20261203
+ref3_deletion_20pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	deletion	0.20	306	1226	20261203
+ref3_sequencing_error_1pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	sequencing_error	0.01	15	1532	20261203
+ref3_sequencing_error_5pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	sequencing_error	0.05	77	1536	20261203
+ref3_sequencing_error_10pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	sequencing_error	0.10	153	1536	20261203
+ref3_sequencing_error_20pct	NR_102810.2 Mycobacterium tuberculosis H37Rv 16S ribosomal RNA, complete sequence	sequencing_error	0.20	306	1530	20261203
+ref4_substitution_1pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	substitution	0.01	15	1537	20261203
+ref4_substitution_5pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	substitution	0.05	77	1537	20261203
+ref4_substitution_10pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	substitution	0.10	154	1537	20261203
+ref4_substitution_20pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	substitution	0.20	307	1537	20261203
+ref4_insertion_1pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	insertion	0.01	15	1552	20261203
+ref4_insertion_5pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	insertion	0.05	77	1614	20261203
+ref4_insertion_10pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	insertion	0.10	154	1691	20261203
+ref4_insertion_20pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	insertion	0.20	307	1844	20261203
+ref4_deletion_1pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	deletion	0.01	15	1522	20261203
+ref4_deletion_5pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	deletion	0.05	77	1460	20261203
+ref4_deletion_10pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	deletion	0.10	154	1383	20261203
+ref4_deletion_20pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	deletion	0.20	307	1230	20261203
+ref4_sequencing_error_1pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	sequencing_error	0.01	15	1533	20261203
+ref4_sequencing_error_5pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	sequencing_error	0.05	77	1535	20261203
+ref4_sequencing_error_10pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	sequencing_error	0.10	154	1526	20261203
+ref4_sequencing_error_20pct	NR_026078.1 Pseudomonas aeruginosa strain DSM 50071 16S ribosomal RNA, complete sequence	sequencing_error	0.20	307	1544	20261203
+ref5_substitution_1pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	substitution	0.01	16	1552	20261203
+ref5_substitution_5pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	substitution	0.05	78	1552	20261203
+ref5_substitution_10pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	substitution	0.10	155	1552	20261203
+ref5_substitution_20pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	substitution	0.20	310	1552	20261203
+ref5_insertion_1pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	insertion	0.01	16	1568	20261203
+ref5_insertion_5pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	insertion	0.05	78	1630	20261203
+ref5_insertion_10pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	insertion	0.10	155	1707	20261203
+ref5_insertion_20pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	insertion	0.20	310	1862	20261203
+ref5_deletion_1pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	deletion	0.01	16	1536	20261203
+ref5_deletion_5pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	deletion	0.05	78	1474	20261203
+ref5_deletion_10pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	deletion	0.10	155	1397	20261203
+ref5_deletion_20pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	deletion	0.20	310	1242	20261203
+ref5_sequencing_error_1pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	sequencing_error	0.01	16	1553	20261203
+ref5_sequencing_error_5pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	sequencing_error	0.05	78	1548	20261203
+ref5_sequencing_error_10pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	sequencing_error	0.10	155	1544	20261203
+ref5_sequencing_error_20pct	NR_118997.2 Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete sequence	sequencing_error	0.20	310	1565	20261203

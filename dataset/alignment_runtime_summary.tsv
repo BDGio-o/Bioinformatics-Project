@@ -1,0 +1,4 @@
+method	queries	comparisons	runtime_seconds	average_ms_per_query
+Needleman-Wunsch	80	400	2.876327	35.954083
+Smith-Waterman	80	400	5.345863	66.823289
+BLASTN	80	80	0.393573	4.919666

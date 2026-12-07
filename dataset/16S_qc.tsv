@@ -1,0 +1,6 @@
+sample	accession	length	invalid_characters	status
+Bacillus_subtilis	NR_102783.2	1550	none	PASS
+Bacteroides_fragilis	NR_074784.2	1529	none	PASS
+Mycobacterium_tuberculosis	NR_102810.2	1532	none	PASS
+Pseudomonas_aeruginosa	NR_026078.1	1537	none	PASS
+Staphylococcus_aureus	NR_118997.2	1552	none	PASS
